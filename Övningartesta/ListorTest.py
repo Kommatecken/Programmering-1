@@ -1,0 +1,14 @@
+städer=["Stockholm","Sundsvall","Göteborg",]
+print(städer)
+städer.append("Motala")
+print(städer)
+städer.insert(2,"Västerås")
+print(städer)
+städer.pop(0)
+print(städer)
+städer.remove("Motala")
+print(städer)
+städer[0]="Eskilstuna"
+print(städer)
+städer.clear()
+print(städer)

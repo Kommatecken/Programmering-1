@@ -1,0 +1,22 @@
+# Funktionerna min() och max() skriver ut det högsta och lägsta värdet.
+numbers=[1,2,3,4,5]
+print(min(numbers))
+print(max(numbers))
+print("______________________________________")
+# Funktionen sum() summerar alla element i listan, men bara om alla element är tal.
+numbers=[1,2,3,4,5]
+print(sum(numbers))
+print("______________________________________")
+#Funktionen pow() andvänds till potensberäkningar.
+x=pow(2,4)
+print(x)
+# Eller
+print (pow(2,4))
+print("______________________________________")
+# Skriv ett program som hittar högsta och lägsta värdet,summerar alla element
+# Kopierar listan och spara det i "copyArray"
+num=[1,2,-29,86,7,-8]
+print(min(num))
+print(max(num))
+print(sum(num))
+copyArray = list(num)

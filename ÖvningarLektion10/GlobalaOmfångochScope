@@ -1,0 +1,24 @@
+"""
+# Ex 1:
+x=300
+def myfunc():
+    print(x)
+myfunc()
+print(x)
+# Ex2:
+x=300
+def myfunc():
+    x=200
+    print(x)
+myfunc()
+print(x)
+"""
+# Ex3:
+x=10
+def visa():
+    x=200
+    print("värdet på x inne i funktionen",x)
+    print("Lokal x inne i funktionen",x)
+print("värdet på x innan funktionen anropas:",x)
+visa()
+print("värdet på x efter funktionen",x)

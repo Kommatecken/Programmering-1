@@ -1,0 +1,12 @@
+# Funktionen type () med Variabler
+x=14
+y=4.6
+A=True
+B=False
+s="Hello"
+print (type(x))
+print (type(y))
+print (type(A))
+print (type(s))
+print (type(B))
+
